@@ -33,7 +33,7 @@ dependencies {
     implementation("androidx.room:room-runtime:$r")
     implementation("androidx.room:room-ktx:$r")
     ksp("androidx.room:room-compiler:$r")
-    val c = "1.6.2"
+    val c = "1.4.2"
     implementation("androidx.camera:camera-core:$c")
     implementation("androidx.camera:camera-camera2:$c")
     implementation("androidx.camera:camera-lifecycle:$c")
